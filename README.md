@@ -70,7 +70,7 @@ FitnessGym-Website/
 
 ## 🌍 Live Demo
 
-The project is deployed and available at: **[https://fitnessgym.dawidolko.pl](https://fitnessgym.dawidolko.pl)**
+The project is deployed and available at: https://fitnessgym.dawidolko.pl
 
 ## 🖼️ Preview
 
