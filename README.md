@@ -21,60 +21,13 @@ FitnessGym-Website/
 │   └── 💻 App.js        # Main application entry point
 ├── 📦 package.json      # Project dependencies and metadata
 └── 📖 README.md         # Project documentation
-```
 
-## 🚀 Getting Started
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/dawidolko/FitnessGym-Website.git
-cd FitnessGym-Website
-```
-
-### 2. Install Dependencies
-
-```bash
-npm install
-```
-
-### 3. Start Development Server
-
-```bash
-npm start
-```
-
-- Open your browser and navigate to [http://localhost:3000](http://localhost:3000)
-
-## ⚙️ System Requirements
-
-### **Essential Tools:**
-
-- **Node.js** (version 14.0 or higher)
-- **npm** or **yarn** package manager
-- **Modern Web Browser** (Chrome, Firefox, Safari, Edge)
-- **Git** for version control
 
 ### **Development Environment:**
 
-- **Code Editor** (VS Code, WebStorm, Sublime Text)
+- **Code Editor** (VS Code)
 - **React Developer Tools** browser extension
 - **Node.js debugging tools**
-
-### **Recommended Extensions:**
-
-- **ES6/React** syntax highlighting
-- **Sass/SCSS** support
-- **Prettier** for code formatting
-- **ESLint** for code quality
-- **Auto Rename Tag** for JSX editing
-
-### **React Ecosystem:**
-
-- **React** (latest version)
-- **React DOM** for rendering
-- **React Scripts** for build configuration
-- **SCSS/SASS** for styling
 
 ## ✨ Key Features
 
@@ -123,23 +76,5 @@ The project is deployed and available at: **[https://fitnessgym.dawidolko.pl](ht
 
 [<img src="src/assets/fitnessgym.dawidolko.pl_.png" width="80%" alt="FitnessGym Website Preview"/>](src/assets/fitnessgym.dawidolko.pl_.png)
 
-## 🤝 Contributing
-
-Contributions are highly welcomed! Here's how you can help:
-
-- 🐛 **Report bugs** - Found an issue? Let us know!
-- 💡 **Suggest improvements** - Have ideas for better features?
-- 🔧 **Submit pull requests** - Share your enhancements and solutions
-- 📖 **Improve documentation** - Help make the project clearer
-
-Feel free to open issues or reach out through GitHub for any questions or suggestions.
-
-## 👨‍💻 Author
-
-Created by **Dawid Olko** - Part of the **FitnessGym** project series.
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
 
 ---
